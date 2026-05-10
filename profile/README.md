@@ -2,14 +2,10 @@
 
 > AI가 채점하는 토익스피킹 실전 모의고사 앱
 
-<br>
-
 ## 서비스 소개
 
 토스스는 실제 토익스피킹 시험과 동일한 구성으로 모의고사를 응시하고,  
 AI가 발음·억양·문법·어휘·유창성을 즉시 채점하여 상세한 피드백을 제공하는 Android 앱입니다.
-
-<br>
 
 ## 주요 기능
 
@@ -22,8 +18,6 @@ AI가 발음·억양·문법·어휘·유창성을 즉시 채점하여 상세한
 | 내 답변 다시 듣기 | 녹음된 답변 재청취 |
 | 결과 공유 | 카카오톡 등으로 결과 카드 공유 |
 | 응시 이력 관리 | 회차별 점수 및 등급 이력 확인 |
-
-<br>
 
 ## 기술 스택
 
@@ -42,8 +36,6 @@ AI가 발음·억양·문법·어휘·유창성을 즉시 채점하여 상세한
 - **Deepgram** — 음성 → 텍스트 변환 (STT)
 - **Gemini** — AI 채점 및 피드백 생성
 
-<br>
-
 ## 아키텍처
 
 ```
@@ -58,8 +50,6 @@ Spring Boot API Server (EC2)
                       (CloudFront CDN)
 ```
 
-<br>
-
 ## 스크린샷
 
 | 시험 화면 (Part 1) | 시험 화면 (Part 2) |
@@ -70,8 +60,6 @@ Spring Boot API Server (EC2)
 | 모의고사 목록 | 채점 결과 | 피드백 상세 | 결과 공유 |
 |:---:|:---:|:---:|:---:|
 |<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/98828620-d529-4346-acfe-284ab55b6873" />| <img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/7b7b0867-dc72-4a12-86f3-c990ad5fe7a0" /> | <img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/761d0c10-c850-4b24-8a20-a3b16a88c8a4" /> | <img width="1080" height="2082" alt="image" src="https://github.com/user-attachments/assets/90c17c1b-eadd-4501-b6f9-328e64b82f0f" /> |
-
-<br>
 
 ## 유의사항
 
